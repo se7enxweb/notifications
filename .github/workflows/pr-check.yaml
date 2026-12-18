@@ -10,5 +10,5 @@ on:
 
 jobs:
   test-base-branch:
-    if: github.event.repository.name != 'bundle-template-internal'
+    if: github.repository_owner == 'ibexa' && (github.event.repository.name != 'bundle-template-internal')
     uses: ibexa/gh-workflows/.github/workflows/pr-check.yml@main

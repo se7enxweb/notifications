@@ -69,6 +69,6 @@
         "sort-packages": true
     },
     "replace": {
-        "ibexa/notifications": "*"
+        "ibexa/notifications": "^6.0"
     }
 }
