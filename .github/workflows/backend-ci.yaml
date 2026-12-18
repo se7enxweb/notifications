@@ -118,6 +118,7 @@ jobs:
                     DATABASE_URL: "pgsql://postgres:postgres@localhost:${{ job.services.postgres.ports[5432] }}/testdb?serverVersion=18"
 
     integration-tests-mysql:
+        if: github.repository_owner == 'ibexa'
         name: MySQL integration tests
         needs: tests
         services:

@@ -8,6 +8,7 @@ on:
 
 jobs:
     workflow-experience:
+        if: github.repository_owner == 'ibexa'
         name: "Notifications browser tests - Experience"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
