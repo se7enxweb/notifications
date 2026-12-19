@@ -1,34 +1,27 @@
 {
-    "name": "ibexa/notifications",
+    "name": "se7enxweb/notifications",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
     "keywords": [
         "ibexa-dxp"
     ],
     "require": {
-        "php": " >=8.3",
-        "ibexa/core": "~5.0.x-dev",
-        "symfony/config": "^7.4",
-        "symfony/dependency-injection": "^7.4",
-        "symfony/event-dispatcher": "^7.4",
-        "symfony/http-foundation": "^7.4",
-        "symfony/http-kernel": "^7.4",
-        "symfony/mailer": "^7.4",
-        "symfony/notifier": "^7.4",
-        "symfony/yaml": "^7.4",
+        "php": ">=8.3 <8.8",
+        "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
+        "se7enxweb/synergy": "~7.4.28",
         "twig/cssinliner-extra": "^3.21",
         "twig/inky-extra": "^3.21"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-migrations": "~5.0.x-dev",
-        "ibexa/doctrine-schema": "~5.0.x-dev",
-        "ibexa/rector": "~5.0.x-dev",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-symfony": "^2.0",
         "phpunit/phpunit": "^9",
-        "qossmic/deptrac-shim": "^0.24.0 || ^1.0.2"
+        "qossmic/deptrac-shim": "^0.24.0 || ^1.0.2",
+        "se7enxweb/code-style": "^2.3.1.1",
+        "se7enxweb/doctrine-migrations": "^5.0.11.1",
+        "se7enxweb/doctrine-schema": "^5.0.11.1",
+        "se7enxweb/rector": "^5.0.11.1"
     },
     "autoload": {
         "psr-4": {
@@ -66,5 +59,8 @@
     "config": {
         "allow-plugins": false,
         "sort-packages": true
+    },
+    "replace": {
+        "ibexa/notifications": "self.version"
     }
 }
