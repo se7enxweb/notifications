@@ -62,5 +62,7 @@
     },
     "replace": {
         "ibexa/notifications": "self.version"
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
